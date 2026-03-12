@@ -1,0 +1,372 @@
+/* Modern Template Styles */
+.modern-template {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  max-width: 850px;
+  margin: 0 auto;
+  background: white;
+}
+
+.modern-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 40px;
+  text-align: center;
+}
+
+.modern-name {
+  font-size: 36px;
+  margin: 0 0 10px 0;
+  font-weight: 700;
+}
+
+.modern-contact,
+.modern-links {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.modern-body {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 30px;
+  padding: 30px;
+}
+
+.modern-sidebar {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.modern-main {
+  padding: 20px;
+}
+
+.modern-section {
+  margin-bottom: 25px;
+}
+
+.modern-section-title {
+  color: #667eea;
+  font-size: 20px;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #667eea;
+  padding-bottom: 5px;
+  font-weight: 600;
+}
+
+.modern-item {
+  margin-bottom: 20px;
+}
+
+.modern-item h3 {
+  margin: 0 0 5px 0;
+  color: #333;
+  font-size: 18px;
+}
+
+.modern-company,
+.modern-institution {
+  color: #666;
+  font-style: italic;
+  margin: 5px 0;
+}
+
+.modern-date {
+  color: #999;
+  font-size: 13px;
+  margin: 5px 0;
+}
+
+.modern-description {
+  color: #555;
+  line-height: 1.6;
+  margin-top: 10px;
+}
+
+.modern-list {
+  list-style: none;
+  padding: 0;
+}
+
+.modern-list li {
+  padding: 5px 0;
+  color: #555;
+}
+
+.modern-summary {
+  line-height: 1.8;
+  color: #555;
+}
+
+/* Classic Template Styles */
+.classic-template {
+  font-family: 'Times New Roman', Times, serif;
+  max-width: 850px;
+  margin: 0 auto;
+  background: white;
+  color: #333;
+}
+
+.classic-header {
+  text-align: center;
+  padding: 30px;
+  border-bottom: 2px solid #333;
+}
+
+.classic-name {
+  font-size: 32px;
+  margin: 0 0 10px 0;
+  font-weight: bold;
+}
+
+.classic-contact {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.classic-linkedin,
+.classic-website {
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.classic-section {
+  padding: 25px 30px;
+  margin-bottom: 10px;
+}
+
+.classic-section-title {
+  font-size: 18px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+  color: #333;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 5px;
+}
+
+.classic-item {
+  margin-bottom: 20px;
+}
+
+.classic-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 5px;
+}
+
+.classic-position,
+.classic-degree,
+.classic-project-name {
+  font-size: 16px;
+  font-weight: bold;
+  margin: 0 0 5px 0;
+}
+
+.classic-date {
+  font-style: italic;
+  color: #666;
+  font-size: 14px;
+}
+
+.classic-company,
+.classic-institution {
+  font-style: italic;
+  color: #555;
+  margin: 5px 0;
+}
+
+.classic-description {
+  line-height: 1.6;
+  color: #444;
+  margin-top: 10px;
+}
+
+.classic-skills {
+  line-height: 1.8;
+  color: #444;
+}
+
+.classic-languages {
+  line-height: 1.8;
+  color: #444;
+}
+
+.classic-summary {
+  line-height: 1.8;
+  color: #444;
+}
+
+/* Creative Template Styles */
+.creative-template {
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+  max-width: 850px;
+  margin: 0 auto;
+  background: linear-gradient(to bottom, #ffecd2 0%, #fcb69f 100%);
+  padding: 30px;
+}
+
+.creative-header {
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+}
+
+.creative-name-wrapper {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.creative-name {
+  font-size: 42px;
+  background: linear-gradient(45deg, #ff6b6b, #feca57);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 0;
+  font-weight: 800;
+}
+
+.creative-contact {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.creative-social {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  font-size: 14px;
+}
+
+.creative-section {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  margin-bottom: 25px;
+}
+
+.creative-section-header {
+  margin-bottom: 20px;
+}
+
+.creative-section-title {
+  font-size: 24px;
+  color: #ff6b6b;
+  margin: 0;
+  font-weight: 700;
+}
+
+.creative-item {
+  margin-bottom: 25px;
+  padding-bottom: 20px;
+  border-bottom: 2px dashed #f0f0f0;
+}
+
+.creative-item:last-child {
+  border-bottom: none;
+}
+
+.creative-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.creative-position,
+.creative-degree,
+.creative-project-name {
+  font-size: 20px;
+  color: #333;
+  font-weight: 700;
+  margin: 0;
+}
+
+.creative-date-badge {
+  background: linear-gradient(45deg, #ff6b6b, #feca57);
+  color: white;
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.creative-company,
+.creative-institution {
+  color: #666;
+  font-size: 15px;
+  margin: 5px 0;
+}
+
+.creative-description {
+  color: #666;
+  line-height: 1.7;
+  margin-top: 10px;
+}
+
+.creative-skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.creative-skill-tag {
+  background: linear-gradient(45deg, #667eea, #764ba2);
+  color: white;
+  padding: 8px 16px;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.creative-languages-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.creative-language-item {
+  background: #f0f0f0;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #555;
+}
+
+.creative-summary {
+  line-height: 1.8;
+  color: #555;
+  font-size: 15px;
+}
+
+/* Print styles for all templates */
+@media print {
+  .modern-template,
+  .classic-template,
+  .creative-template {
+    box-shadow: none;
+    margin: 0;
+    width: 100%;
+    max-width: none;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+  }
+}
